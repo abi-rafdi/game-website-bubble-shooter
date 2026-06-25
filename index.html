@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Bubble Shooter Sederhana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container" style="position: relative;">
+        <h1>Bubble Shooter</h1>
+        
+        <div class="game-header" style="color: white; font-family: Arial, sans-serif; width: 400px; margin: 0 auto 10px auto; display: flex; justify-content: space-between; align-items: center;">
+            <div id="hud-mode" style="font-size: 14px; opacity: 0.7; font-weight: bold; text-align: left;">MODE: -</div>
+            <div id="scoreBoard" style="font-size: 24px; font-weight: bold; text-align: center;">Skor: <span id="score">0</span></div>
+            <div id="hud-highscore" style="font-size: 14px; color: #ffa502; font-weight: bold; text-align: right;">HI-SCORE: 0</div>
+        </div>
+
+        <div style="position: relative; width: 400px; margin: 0 auto;">
+            <canvas id="gameCanvas" width="400" height="500"></canvas>
+            
+            <div id="about-github-link" style="position: absolute; top: 245px; left: 0; width: 100%; text-align: center; display: none; font-family: Arial, sans-serif;">
+                <a href="https://github.com/abi-rafdi" target="_blank" style="color: #1e90ff; font-size: 15px; font-weight: bold; text-decoration: none; background: rgba(0,0,0,0.6); padding: 4px 10px; border-radius: 4px;">
+                    🔗 github.com/abi-rafdi
+                </a>
+            </div>
+        </div>
+
+        <div id="control-buttons" style="width: 400px; margin: 10px auto; display: flex; justify-content: space-between; gap: 10px;">
+            <button id="btn-restart-out" style="flex: 1; padding: 10px; font-size: 14px; font-weight: bold; background-color: #2ed573; color: white; border: none; border-radius: 5px; cursor: pointer;">🔄 Restart</button>
+            <button id="btn-menu-out" style="flex: 1; padding: 10px; font-size: 14px; font-weight: bold; background-color: #1e90ff; color: white; border: none; border-radius: 5px; cursor: pointer;">🏠 Main Menu</button>
+        </div>
+
+        <p>Arahkan mouse dan **Klik Kiri** untuk menembak!</p>
+        <p>Tekan Tombol "Z" untuk Mengganti Bola!</p>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
